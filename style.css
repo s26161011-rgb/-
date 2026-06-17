@@ -1,0 +1,420 @@
+/* アスキーコードをutf8に */
+@charset "utf-8";
+
+/* 共通デザイン */
+/* ページのスクロール移動をスムーズに */
+html {
+  scroll-behavior: smooth;
+}
+
+:target {
+  padding-top: 64px;
+}
+
+/* body全体にフォント指定と背景色 */
+body {
+  font-family: sans-serif;
+  background-color: #fff1cf;
+}
+
+/* h2とh3の文字デザインを指定 */
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #6f4c5b;
+}
+
+h3 {
+  font-size: 16px;
+  font-weight: bold;
+}
+/* ヘッダのスタイルを指定 */
+header {
+  width: 960px;
+  margin: 32px auto 32px auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+header img {
+  width: 640px;
+}
+
+.site_reserve {
+  width: 320px;
+  text-align: right;
+}
+/* スマホ用ヘッダのスタイル*/
+@media screen and (max-width: 960px) {
+  header {
+    width: 100%;
+  }
+
+  header img {
+    width: 100%;
+  }
+
+  .site_reserve {
+    width: 100%;
+    text-align: center;
+  }
+}
+/* メインの指定 */
+main {
+  max-width: 960px;
+  margin: 0 auto 0 auto;
+  text-align: center;
+  background-color: #fff;
+}
+
+/* メインのナビゲーションバーを指定 */
+nav {
+  background-color: #6f4c5b;
+  position: sticky;
+  top: 0;
+  width: 100%;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 960px;
+  margin: 8px auto 8px auto;
+  list-style: none;
+}
+
+nav li {
+  width: 96px;
+  margin: 8px;
+  text-align: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+}
+
+nav a:hover {
+  opacity: 0.7;
+}
+/* メインのイベント画像の指定 */
+#main-event img {
+  width: 280px;
+  margin: 8px;
+}
+
+/* スマホ用イベント画像のスタイル*/
+@media screen and (max-width: 960px) {
+  #main-event img {
+    width: 90%;
+  }
+}
+
+/* テーマロゴの画像のスタイル指定 */
+.theme_logo {
+  margin: 0 auto 0 auto;
+}
+
+/* スマホ用テーマロゴの画像のデザイン指定 */
+@media screen and (max-width: 960px) {
+  .theme_logo img {
+    width: 100%;
+  }
+}
+/* メインのお知らせの指定 */
+#main-news {
+  margin: 80px auto 80px auto;
+}
+#main-news h3 {
+  margin: 32px auto 4px auto;
+}
+.twitter-timeline {
+  margin: 0 auto 0 auto;
+}
+
+/* スマホ用お知らせのスタイル*/
+@media screen and (max-width: 960px) {
+  .twitter-timeline {
+    width: 100%;
+  }
+  .calendar_news iframe {
+    width: 100%;
+  }
+}
+/* メインのコンセプトの指定 */
+#main-concept {
+  margin: 80px auto 80px auto;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#main-concept img {
+  margin: 0 auto 0 auto;
+}
+
+#main-concept h2 {
+  width: 100%;
+}
+
+.concept_category {
+  width: 50%;
+  margin: 8px auto 8px auto;
+}
+
+.concept_category img {
+  width: 320px;
+  border-radius: 32px;
+}
+.concept_category p {
+  margin: 80px auto 0 auto;
+  padding: 32px;
+  width: 320px;
+  line-height: 32px;
+  font-size: 18px;
+  background-color: #fff0f5;
+  border: dashed 2px #773d50;
+  color: #6f4c5b;
+}
+
+/* スマホ用コンセプトのスタイル*/
+@media screen and (max-width: 960px) {
+  .concept_category {
+    width: 100%;
+  }
+
+  .concept_category p {
+    margin: 0 auto 32px auto;
+  }
+}
+/* メインのメニューの指定 */
+#main-menu {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+#main-menu img {
+  margin: 0 auto 0 auto;
+}
+
+#main-menu h2 {
+  width: 100%;
+}
+
+.menu_category {
+  width: 50%;
+  margin: 0 auto 32px auto;
+}
+
+.menu_category img {
+  width: 320px;
+  height: 240px;
+}
+
+.menu_category ul {
+  text-align: center;
+  list-style: none;
+}
+
+/* スマホ用メニューのスタイル*/
+@media screen and (max-width: 960px) {
+  .menu_category {
+    width: 100%;
+  }
+}
+　img {
+  width: 340px;
+}
+img {
+  max-width: 100%; /* 最大幅を画面幅の100%に設定 */
+  height: auto; /* 高さを自動調整 */
+}
+/* ===== カレンダー全体の基本設定 ===== */
+table.calendar {
+  border-collapse: collapse;
+  width: 100%;
+  max-width: 800px;
+  margin: 20px auto;
+  font-family: "Segoe UI", "Hiragino Sans", "Meiryo", sans-serif;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== 見出し（曜日） ===== */
+.calendar th {
+  background-color: #f0f0f0;
+  color: #333;
+  padding: 10px;
+  text-align: center;
+  font-weight: bold;
+  border: 1px solid #ccc;
+}
+
+/* ===== 日付セル ===== */
+.calendar td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: center;
+  vertical-align: top;
+  height: 80px;
+  transition: background-color 0.2s ease;
+}
+
+/* ===== 土日・祝日カラー ===== */
+.calendar th.sun,
+.calendar td.sun {
+  color: #e17f7e;
+  background-color: #fff5f5;
+}
+.calendar th.sat,
+.calendar td.sat {
+  color: #3b82f6;
+  background-color: #f0f8ff;
+}
+
+/* ===== 今日の日付を強調 ===== */
+.calendar td.today {
+  background-color: #ffe08a;
+  font-weight: bold;
+  border: 2px solid #ff9800;
+}
+
+/* ===== ホバー時のエフェクト ===== */
+.calendar td:hover {
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+
+/* ===== 前後月の日付をグレー表示 ===== */
+.calendar td.mute {
+  color: #aaa;
+  background-color: #fafafa;
+}
+
+/* ===== レスポンシブ対応 ===== */
+@media (max-width: 600px) {
+  .calendar th,
+  .calendar td {
+    padding: 6px;
+    font-size: 12px;
+  }
+}
+.map-container {
+  max-width: 800px;
+  margin: 0 auto;
+  border: 2px solid #ccc;
+}
+
+svg {
+  width: 100%;
+  height: auto;
+}
+
+.place {
+  fill: #f0c674;
+  stroke: #333;
+  stroke-width: 2;
+  cursor: pointer;
+  transition: fill 0.3s;
+}
+
+.place:hover {
+  fill: #ffcc33;
+}
+
+.landmark {
+  fill: #8fd19e;
+  stroke: #333;
+  stroke-width: 2;
+  cursor: pointer;
+  transition: fill 0.3s;
+}
+
+.landmark:hover {
+  fill: #5cb85c;
+}
+
+.road {
+  fill: none;
+  stroke: #555;
+  stroke-width: 8;
+  stroke-linecap: round;
+}
+
+.signal {
+  fill: red;
+  stroke: #333;
+  stroke-width: 1;
+}
+
+.arrow {
+  fill: #555;
+}
+
+.label {
+  font-size: 16px;
+  font-weight: bold;
+  pointer-events: none;
+}
+
+.label-small {
+  font-size: 12px;
+  pointer-events: none;
+}
+
+#info {
+  margin-top: 20px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #fafafa;
+}
+/* ==========================================
+   メニューとテイクアウトのレイアウト＆拡大
+========================================== */
+#main-menu,
+#takeout {
+  display: block; /* 1. 崩れた横並びを綺麗な縦並びに直す */
+  text-align: center;
+  padding-bottom: 80px;
+}
+
+/* 見出し（【パスタ】など）をデカく見やすく */
+#main-menu h3,
+#takeout h3 {
+  margin: 48px auto 16px auto;
+  font-size: 26px;
+  color: #6f4c5b;
+  letter-spacing: 2px;
+}
+
+/* 画像を切れずに大迫力で表示する */
+#main-menu img,
+#takeout img {
+  display: block;
+  margin: 0 auto 24px auto;
+  width: 480px; /* 横幅をしっかりデカく */
+  height: auto; /* ★画像が絶対に切れないように自動調整 */
+  max-width: 90%; /* スマホ画面でもはみ出さないようにガード */
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* 料理名リストの文字をデカくして中央寄せ */
+#main-menu ul,
+#takeout ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 48px auto;
+  max-width: 440px;
+  text-align: left;
+  display: inline-block;
+}
+
+#main-menu li,
+#takeout li {
+  padding: 12px 0;
+  border-bottom: 1px dashed #6f4c5b; /* メニュー風の点線 */
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+}
